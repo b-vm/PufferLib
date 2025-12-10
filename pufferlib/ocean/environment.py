@@ -130,6 +130,7 @@ MAKE_FUNCTIONS = {
     'moba': 'Moba',
     'matsci': 'Matsci',
     'memory': 'Memory',
+    'milling2d': 'Milling2D',
     'boids': 'Boids',
     'drone': 'Drone',
     'nmmo3': 'NMMO3',
